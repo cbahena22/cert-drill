@@ -1,4 +1,5 @@
 # cert-drill
+[![tests](https://github.com/cbahena22/cert-drill/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/cbahena22/cert-drill/actions/workflows/tests.yml)
 
 A study drill for any exam, from your own notes. It is designed for Claude to write the questions from a source you supply and to grade free-text answers; this repository ships hand-written replays only, with no live model output yet. Plain code checks every question, every citation and the schedule; you decide what enters the deck.
 
